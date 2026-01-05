@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/shridmishra/practicejs?style=social" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/shridmishra/practicejs?style=social" alt="Forks" />
-  <img src="https://img.shields.io/github/issues/shridmishra/practicejs" alt="Issues" />
-  <img src="https://img.shields.io/github/license/shridmishra/practicejs" alt="License" />
+  <img src="https://img.shields.io/github/stars/sr-anthony/practicejs?style=social" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/sr-anthony/practicejs?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/sr-anthony/practicejs" alt="Issues" />
+  <img src="https://img.shields.io/github/license/sr-anthony/practicejs" alt="License" />
 </p>
 
 </div>
@@ -167,7 +167,7 @@ Google OAuth credentials (optional)
 **1️⃣ Clone the repository**
 
 ```bash
-git clone https://github.com/shridmishra/practicejs.git
+git clone https://github.com/sr-anthony/practicejs.git
 cd practicejs
 ```
 
@@ -401,92 +401,6 @@ npm run build
 
 </details>
 
----
-
-## 🤝 Contributing
-
-<div align="center">
-
-### We love contributions! ❤️
-
-</div>
-
-Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**!
-
-### How to Contribute
-
-1. 🍴 **Fork** the project
-2. 🌿 **Create** your feature branch
-   ```bash
-   git checkout -b feature/AmazingFeature
-   ```
-3. 💾 **Commit** your changes
-   ```bash
-   git commit -m 'Add some AmazingFeature'
-   ```
-4. 📤 **Push** to the branch
-   ```bash
-   git push origin feature/AmazingFeature
-   ```
-5. 🎉 **Open** a Pull Request
-
-### Contribution Ideas
-
-- 🐛 Report bugs
-- 💡 Suggest new features
-- 📝 Add new problems
-- 🎨 Improve UI/UX
-- 📖 Enhance documentation
-- ⚡ Optimize performance
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👨‍💻 Author
-
-<div align="center">
-
-### Shrid Mishra
-
-[![GitHub](https://img.shields.io/badge/GitHub-shridmishra-181717?style=for-the-badge&logo=github)](https://github.com/shridmishra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shridmishra)
-
-</div>
-
----
-
-## 🙏 Acknowledgments
-
-Special thanks to these amazing projects and communities:
-
-- 🎨 [**shadcn/ui**](https://ui.shadcn.com/) - Beautiful component library
-- ⚡ [**Next.js**](https://nextjs.org/) - The React framework for production
-- 🔷 [**Vercel**](https://vercel.com/) - Deployment and hosting platform
-- 💚 [**MongoDB**](https://www.mongodb.com/) - Database solution
-- 🎭 [**Framer Motion**](https://www.framer.com/motion/) - Animation library
-- 🌈 [**Tailwind CSS**](https://tailwindcss.com/) - Utility-first CSS framework
-
-And all the **contributors** who help make PracticeJS better! 🎉
-
----
-
-<div align="center">
-
-### ⭐ Star this repo if you find it helpful!
-
-<br/>
-
-![Star History](https://img.shields.io/github/stars/shridmishra/practicejs?style=social)
-
-<br/>
-<br/>
-
-**Made with ❤️ and ☕ by [Shrid Mishra](https://github.com/shridmishra)**
 
 <br/>
 
